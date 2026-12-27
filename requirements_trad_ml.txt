@@ -1,4 +1,4 @@
-black==23.3.0
+black==26.10.1
 category-encoders==2.6.3
 mlflow-skinny==2.9.2
 numpy==1.23.5
